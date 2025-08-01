@@ -1,0 +1,47 @@
+{
+  "name": "searcher-extractor",
+  "version": "1.0.0",
+  "description": "Script professionnel pour rechercher, extraire et convertir des données OSM (hôpitaux, centres de santé) en CSV, depuis Overpass API.",
+  "author": "Barthez <kenwoubarthez@gmail.com>",
+  "license": "MIT",
+  "keywords": [
+    "osm",
+    "overpass-api",
+    "csv-export",
+    "data-extraction",
+    "yaounde",
+    "douala",
+    "healthcare",
+    "typescript",
+    "bun"
+  ],
+  "homepage": "https://github.com/01Barthez/searcher-extractor#readme",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:01Barthez/searcher-extractor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/01Barthez/searcher-extractor/issues"
+  },
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "start": "bun run src/index.ts",
+    "build": "bun build src/index.ts --outfile dist/index.js",
+    "lint": "bunx eslint ./src --ext .ts",
+    "format": "bunx prettier --write ./src",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.11.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-import": "^2.29.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.4.0"
+  }
+}
